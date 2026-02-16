@@ -24,10 +24,40 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="creteil"
         options={{
-          title: 'Explore',
+          title: 'Creteil',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="graduationcap.fill" color={color} />,
+        }}
+      />
+       <Tabs.Screen
+        name="prive"
+        options={{
+          title: 'Privé',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="lock.fill" color={color} />,
+        }}
+      />
+      
+      <Tabs.Screen
+        name="types"
+        options={{
+          title: 'Types',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="chart.bar.fill" color={color} />,
+        }}
+      />
+     <Tabs.Screen
+        name="mails"
+        options={{
+          title: 'Mails',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+      />
+    <Tabs.Screen
+        name="nombre"
+        options={{
+          title: 'Nombre',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="list.number"
+ color={color} />,
         }}
       />
     </Tabs>
